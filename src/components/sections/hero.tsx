@@ -7,8 +7,8 @@ import { AnimatedSkills } from "@/components/layout/animated-skills";
 export function HeroSection() {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center text-center overflow-hidden">
-      <div className="absolute inset-0 animated-gradient -z-10"></div>
-      <div className="container px-4 md:px-6">
+      <div className="absolute inset-0 tech-background -z-10"></div>
+      <div className="container px-4 md:px-6 relative z-10">
         <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="space-y-6 text-left animate-fade-in">
                 <p className="text-lg md:text-xl text-primary font-medium">Hello, I'm</p>
@@ -44,7 +44,7 @@ export function HeroSection() {
             </div>
         </div>
       </div>
-      <div className="absolute bottom-10 left-1/2 -translate-x-1/2">
+      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-10">
         <div className="w-6 h-10 border-2 border-primary/50 rounded-full flex justify-center p-1">
             <div className="w-1 h-2 bg-primary/50 rounded-full animate-bounce"></div>
         </div>
