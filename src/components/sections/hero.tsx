@@ -35,7 +35,7 @@ export function HeroSection() {
                 <AnimatedSkills />
                 <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl shadow-primary/20">
                     <Image
-                        src="/my.jpg"
+                        src="/icons/my.jpg"
                         alt="Suraj Madhushan"
                         fill
                         className="object-cover"
