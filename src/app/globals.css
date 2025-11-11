@@ -102,8 +102,8 @@
     right: 0;
     bottom: 0;
     background-image:
-      linear-gradient(hsla(var(--border), 0.2) 1px, transparent 1px),
-      linear-gradient(to right, hsla(var(--border), 0.2) 1px, transparent 1px);
+      linear-gradient(hsla(var(--border) / 0.2) 1px, transparent 1px),
+      linear-gradient(to right, hsla(var(--border) / 0.2) 1px, transparent 1px);
     background-size: 2rem 2rem;
     z-index: 0;
     opacity: 0.5;
@@ -144,8 +144,8 @@
   }
 
   @keyframes gradient-bg {
-    '0%, 100%': { 'background-position': '0% 50%' },
-    '50%': { 'background-position': '100% 50%' },
+    0%, 100% { background-position: 0% 50% }
+    50% { background-position: 100% 50% }
   }
 
   .animated-gradient {
