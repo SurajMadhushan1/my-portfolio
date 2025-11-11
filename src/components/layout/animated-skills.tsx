@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useEffect, useState } from 'react';
-import { skills, icons } from '@/lib/data';
+import Image from 'next/image';
+import { skills } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { Card } from '@/components/ui/card';
 
@@ -19,7 +20,6 @@ export function AnimatedSkills() {
   return (
     <div className="absolute w-full h-full flex items-center justify-center">
       {skills.map((skill, index) => {
-        const Icon = icons[skill.iconName];
         const angle = (index / numIcons) * 2 * Math.PI;
         const x = radius * Math.cos(angle);
         const y = radius * Math.sin(angle);
@@ -32,11 +32,17 @@ export function AnimatedSkills() {
               isMounted ? 'opacity-100' : 'opacity-0'
             )}
             style={{
-              transform: isMounted ? `translate(${x}px, ${y}px) rotate(${angle}rad)` : 'translate(0,0) scale(0.5)',
+              transform: isMounted ? `translate(${x}px, ${y}px)` : 'translate(0,0) scale(0.5)',
               transitionDelay: `${index * 100}ms`
             }}
           >
-            <Icon className="h-8 w-8 text-primary" />
+            <Image
+              src={skill.icon}
+              alt={skill.name}
+              width={32}
+              height={32}
+              className="h-8 w-8"
+            />
           </Card>
         );
       })}

@@ -1,4 +1,5 @@
-import { skills, icons } from "@/lib/data";
+import Image from 'next/image';
+import { skills } from "@/lib/data";
 import { Card } from "@/components/ui/card";
 
 export function SkillsSection() {
@@ -13,15 +14,18 @@ export function SkillsSection() {
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 text-center">
-          {skills.map((skill) => {
-            const Icon = icons[skill.iconName];
-            return (
-              <Card key={skill.name} className="bg-card/50 backdrop-blur-sm p-6 flex flex-col items-center justify-center gap-4 transition-all duration-300 hover:bg-card hover:-translate-y-2">
-                <Icon className="h-10 w-10 text-primary" />
-                <p className="font-semibold text-sm">{skill.name}</p>
-              </Card>
-            );
-          })}
+          {skills.map((skill) => (
+            <Card key={skill.name} className="bg-card/50 backdrop-blur-sm p-6 flex flex-col items-center justify-center gap-4 transition-all duration-300 hover:bg-card hover:-translate-y-2">
+              <Image
+                src={skill.icon}
+                alt={skill.name}
+                width={40}
+                height={40}
+                className="h-10 w-10"
+              />
+              <p className="font-semibold text-sm">{skill.name}</p>
+            </Card>
+          ))}
         </div>
       </div>
     </section>

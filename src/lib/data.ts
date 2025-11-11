@@ -55,14 +55,14 @@ export const projects = [
 ];
 
 export const skills = [
-  { name: "Flutter", iconName: "Smartphone" },
-  { name: "Dart", iconName: "Code2" },
-  { name: "Firebase", iconName: "Database" },
-  { name: "Node.js", iconName: "Server" },
-  { name: "API Integration", iconName: "Plug" },
-  { name: "AdMob", iconName: "BadgeDollarSign" },
-  { name: "Play Store", iconName: "PlayCircle" },
-  { name: "Git", iconName: "GitBranch" },
+  { name: "Flutter", icon: "/icons/flutter.png" },
+  { name: "Dart", icon: "/icons/dart.png" },
+  { name: "Firebase", icon: "/icons/firebase.png" },
+  { name: "Node.js", icon: "/icons/nodejs.png" },
+  { name: "API Integration", icon: "/icons/api.png" },
+  { name: "AdMob", icon: "/icons/admob.png" },
+  { name: "Play Store", icon: "/icons/playstore.png" },
+  { name: "Git", icon: "/icons/git.png" },
 ];
 
 export const experience = [
