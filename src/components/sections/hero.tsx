@@ -35,11 +35,10 @@ export function HeroSection() {
                 <AnimatedSkills />
                 <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl shadow-primary/20">
                     <Image
-                        src="https://picsum.photos/seed/dev/400/400"
+                        src="/my.jpg"
                         alt="Suraj Madhushan"
                         fill
                         className="object-cover"
-                        data-ai-hint="developer portrait"
                     />
                 </div>
             </div>
