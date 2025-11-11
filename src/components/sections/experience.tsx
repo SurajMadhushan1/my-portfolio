@@ -1,3 +1,5 @@
+"use client";
+
 import { experience, education, icons } from "@/lib/data";
 import { Timeline, TimelineItem, TimelineContent, TimelineDot, TimelineConnector, TimelineTitle, TimelineDescription, TimelineDate, TimelineHeading } from "@/components/ui/timeline";
 import { Briefcase, GraduationCap } from "lucide-react";
