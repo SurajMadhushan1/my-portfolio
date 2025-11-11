@@ -34,7 +34,7 @@ export const projects = [
     tags: ["Flutter", "Firebase", "Provider", "E-commerce"],
     githubUrl: "https://github.com/suraj",
     playStoreUrl: "https://play.google.com/store/apps",
-    image: { id: "project1" }
+    images: [{ id: "project1-1" }, {id: "project1-2"}, {id: "project1-3"}]
   },
   {
     title: "Task Management App",
@@ -42,7 +42,7 @@ export const projects = [
     tags: ["Flutter", "SQLite", "Productivity"],
     githubUrl: "https://github.com/suraj",
     playStoreUrl: "https://play.google.com/store/apps",
-    image: { id: "project2" }
+    images: [{ id: "project2-1" }, {id: "project2-2"}]
   },
   {
     title: "Social Media App",
@@ -50,7 +50,7 @@ export const projects = [
     tags: ["Flutter", "Node.js", "MongoDB", "Socket.io"],
     githubUrl: "https://github.com/suraj",
     playStoreUrl: "https://play.google.com/store/apps",
-    image: { id: "project3" }
+    images: [{ id: "project3-1" }, {id: "project3-2"}]
   },
 ];
 
