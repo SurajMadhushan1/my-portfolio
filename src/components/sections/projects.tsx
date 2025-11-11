@@ -46,12 +46,12 @@ export function ProjectsSection() {
                   <CardHeader>
                     {coverImage && (
                       <DialogTrigger asChild onClick={() => setSelectedProject(project)}>
-                         <div className="relative cursor-pointer group h-[250px] bg-muted/20 rounded-t-lg overflow-hidden">
+                         <div className="relative cursor-pointer group h-[250px] bg-muted/20 rounded-t-lg overflow-hidden flex items-center justify-center">
                             <Image
                               src={coverImage.imageUrl}
                               alt={project.title}
                               fill
-                              className="object-contain"
+                              className="object-contain p-4"
                               data-ai-hint={coverImage.imageHint}
                             />
                             <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
