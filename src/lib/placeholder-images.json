@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project1",
+      "description": "A screenshot of an e-commerce app's product page.",
+      "imageUrl": "https://images.unsplash.com/photo-1558655146-364adaf1fcc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwYXBwfGVufDB8fHx8MTc2Mjc1ODQ1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project2",
+      "description": "A screenshot of a task management app showing a list of tasks.",
+      "imageUrl": "https://images.unsplash.com/photo-1759884247146-b6cba3d92341?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0YXNrJTIwbGlzdHxlbnwwfHx8fDE3NjI4NDQ1MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "task list"
+    },
+    {
+      "id": "project3",
+      "description": "A screenshot of a social media app's user profile screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1728818788703-fefdc5a679ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2NpYWwlMjBwcm9maWxlfGVufDB8fHx8MTc2Mjg0NDUyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social profile"
+    }
+  ]
 }
