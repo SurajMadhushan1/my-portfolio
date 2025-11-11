@@ -18,7 +18,7 @@ import {
 } from "@/components/ui/carousel";
 
 export function ProjectsSection() {
-  const [selectedProject, setSelectedProject] = useState<{ title: string; images: ImagePlaceholder[] } | null>(null);
+  const [selectedProject, setSelectedProject] = useState<(typeof projects[0]) | null>(null);
 
   const getProjectImages = (project: typeof projects[0]): ImagePlaceholder[] => {
     return project.images
@@ -45,14 +45,13 @@ export function ProjectsSection() {
                 <Card key={index} className="flex flex-col bg-card/50 backdrop-blur-sm border-border hover:border-primary transition-all duration-300 hover:shadow-primary/20 hover:shadow-2xl">
                   <CardHeader>
                     {coverImage && (
-                      <DialogTrigger asChild>
-                         <div className="relative cursor-pointer group">
+                      <DialogTrigger asChild onClick={() => setSelectedProject(project)}>
+                         <div className="relative cursor-pointer group h-[250px]">
                             <Image
                               src={coverImage.imageUrl}
                               alt={project.title}
-                              width={600}
-                              height={400}
-                              className="rounded-t-lg aspect-video object-cover"
+                              fill
+                              className="rounded-t-lg object-contain"
                               data-ai-hint={coverImage.imageHint}
                             />
                             <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -93,26 +92,30 @@ export function ProjectsSection() {
           </div>
 
           <DialogContent className="max-w-3xl">
-              <DialogHeader>
-                  <DialogTitle>{projects[0].title}</DialogTitle>
-              </DialogHeader>
-              <Carousel>
-                  <CarouselContent>
-                      {getProjectImages(projects[0]).map((image, idx) => (
-                           <CarouselItem key={idx}>
-                              <Image
-                                src={image.imageUrl}
-                                alt={image.description}
-                                width={1200}
-                                height={800}
-                                className="rounded-lg aspect-video object-contain"
-                              />
-                           </CarouselItem>
-                      ))}
-                  </CarouselContent>
-                  <CarouselPrevious />
-                  <CarouselNext />
-              </Carousel>
+            {selectedProject && (
+              <>
+                <DialogHeader>
+                    <DialogTitle>{selectedProject.title}</DialogTitle>
+                </DialogHeader>
+                <Carousel>
+                    <CarouselContent>
+                        {getProjectImages(selectedProject).map((image, idx) => (
+                             <CarouselItem key={idx}>
+                                <Image
+                                  src={image.imageUrl}
+                                  alt={image.description}
+                                  width={1200}
+                                  height={800}
+                                  className="rounded-lg aspect-video object-contain"
+                                />
+                             </CarouselItem>
+                        ))}
+                    </CarouselContent>
+                    <CarouselPrevious />
+                    <CarouselNext />
+                </Carousel>
+              </>
+            )}
           </DialogContent>
         </Dialog>
       </div>

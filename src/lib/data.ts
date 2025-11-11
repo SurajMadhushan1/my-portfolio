@@ -29,12 +29,20 @@ export const navLinks = [
 
 export const projects = [
   {
-    title: "E-Commerce App",
-    description: "A full-featured e-commerce application built with Flutter, featuring a clean UI, state management with Provider, and Firebase backend integration for authentication, database, and storage.",
-    tags: ["Flutter", "Firebase", "Provider", "E-commerce"],
+    title: "Easy GPA Calculator App",
+    description: "Built using Flutter, this app allows students to:• Manage multiple users • View GPA separately by semester • Add unlimited modules with credit values and results • Choose between GPA and non-GPA entries • Experience a clean and modern UI design • Store data locally using SQLite • Monetized with Google AdMob ads",
+    tags: ["Flutter", "SQLite", "Provider", "AdMob"],
     githubUrl: "https://github.com/suraj",
     playStoreUrl: "https://play.google.com/store/apps",
-    images: [{ id: "project1-1" }, {id: "project1-2"}, {id: "project1-3"}]
+    images: [{ id: "project1-1" },
+      { id: "project1-2" },
+      { id: "project1-3" },
+      { id: "project1-4" },
+      { id: "project1-5" },
+      { id: "project1-6" },
+      { id: "project1-7" },
+      { id: "project1-8" },
+      { id: "project1-9" }]
   },
   {
     title: "Task Management App",
