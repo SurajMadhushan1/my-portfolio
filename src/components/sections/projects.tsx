@@ -52,12 +52,14 @@ export function ProjectsSection() {
                       GitHub
                     </a>
                   </Button>
-                  <Button asChild>
-                    <a href={project.playStoreUrl} target="_blank" rel="noopener noreferrer">
-                      <PlayCircle className="mr-2 h-4 w-4" />
-                      Play Store
-                    </a>
-                  </Button>
+                  {project.playStoreUrl && (
+                    <Button asChild>
+                      <a href={project.playStoreUrl} target="_blank" rel="noopener noreferrer">
+                        <PlayCircle className="mr-2 h-4 w-4" />
+                        Play Store
+                      </a>
+                    </Button>
+                  )}
                 </CardFooter>
               </Card>
             );

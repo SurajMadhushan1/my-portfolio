@@ -15,7 +15,8 @@ import {
   GraduationCap,
   Plug,
   BadgeDollarSign,
-  Upload
+  Upload,
+  PlayCircle
 } from "lucide-react";
 
 export const navLinks = [
@@ -60,7 +61,7 @@ export const skills = [
   { name: "Node.js", iconName: "Server" },
   { name: "API Integration", iconName: "Plug" },
   { name: "AdMob", iconName: "BadgeDollarSign" },
-  { name: "Play Store", iconName: "Store" },
+  { name: "Play Store", iconName: "PlayCircle" },
   { name: "Git", iconName: "GitBranch" },
 ];
 
@@ -95,7 +96,7 @@ export const socialLinks = [
   { href: "https://github.com/suraj", label: "GitHub", iconName: "Github" },
   { href: "https://linkedin.com/in/suraj", label: "LinkedIn", iconName: "Linkedin" },
   { href: "mailto:suraj@example.com", label: "Email", iconName: "Mail" },
-  { href: "https://play.google.com/store/apps", label: "Play Store", iconName: "Store" },
+  { href: "https://play.google.com/store/apps", label: "Play Store", iconName: "PlayCircle" },
 ];
 
 export const icons: { [key: string]: LucideIcon } = {
@@ -114,5 +115,6 @@ export const icons: { [key: string]: LucideIcon } = {
   Store,
   Plug,
   BadgeDollarSign,
-  Upload
+  Upload,
+  PlayCircle
 };
