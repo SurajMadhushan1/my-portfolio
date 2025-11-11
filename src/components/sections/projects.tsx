@@ -23,7 +23,7 @@ export function ProjectsSection() {
   const getProjectImages = (project: typeof projects[0]): ImagePlaceholder[] => {
     return project.images
       .map(imgRef => PlaceHolderImages.find(img => img.id === imgRef.id))
-      .filter((img): img is ImagePlaceholder => !!img);
+      .filter((img): img is Imageplaceholder => !!img);
   };
   
   return (
@@ -51,7 +51,7 @@ export function ProjectsSection() {
                               src={coverImage.imageUrl}
                               alt={project.title}
                               fill
-                              className="object-cover"
+                              className="object-contain p-4"
                               data-ai-hint={coverImage.imageHint}
                             />
                             <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
