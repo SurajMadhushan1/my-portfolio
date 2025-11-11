@@ -12,7 +12,10 @@ import {
   Store,
   LucideIcon,
   Briefcase,
-  GraduationCap
+  GraduationCap,
+  Plug,
+  BadgeDollarSign,
+  Upload
 } from "lucide-react";
 
 export const navLinks = [
@@ -55,34 +58,35 @@ export const skills = [
   { name: "Dart", iconName: "Code2" },
   { name: "Firebase", iconName: "Database" },
   { name: "Node.js", iconName: "Server" },
-  { name: "React", iconName: "Atom" },
-  { name: "Tailwind CSS", iconName: "Wind" },
+  { name: "API Integration", iconName: "Plug" },
+  { name: "AdMob", iconName: "BadgeDollarSign" },
+  { name: "Play Store", iconName: "Store" },
   { name: "Git", iconName: "GitBranch" },
 ];
 
 export const experience = [
   {
-    title: "Senior Flutter Developer",
-    company: "Tech Solutions Inc.",
+    title: "Flutter Developer",
+    company: "Freelance",
     date: "2020 - Present",
-    description: "Led development of several large-scale mobile applications, mentored junior developers, and improved app performance by 30%.",
+    description: "Designed, developed, and deployed several mobile applications to the Google Play Store, handling everything from UI/UX to backend integration and monetization.",
     iconName: "Briefcase"
   },
   {
-    title: "Mobile App Developer",
-    company: "Creative Apps LLC",
-    date: "2018 - 2020",
-    description: "Developed and maintained cross-platform applications for various clients, focusing on delivering high-quality user experiences.",
-    iconName: "Briefcase"
+    title: "Published Apps on Play Store",
+    company: "Google Play",
+    date: "2020 - Present",
+    description: "Successfully published and maintained multiple applications on the Google Play Store, managing the full lifecycle from submission to updates and user feedback.",
+    iconName: "Upload"
   },
 ];
 
 export const education = [
     {
-      degree: "Bachelor of Science in Computer Science",
-      institution: "University of Technology",
-      date: "2014 - 2018",
-      description: "Focused on software engineering principles, algorithms, and data structures. Graduated with honors.",
+      degree: "Bachelor of ICT (Software Engineering)",
+      institution: "University of Sri Jayewardenepura",
+      date: "2020 - Present",
+      description: "Pursuing a degree with a focus on software engineering principles, mobile application development, and modern software architecture.",
       iconName: "GraduationCap"
     },
 ];
@@ -107,5 +111,8 @@ export const icons: { [key: string]: LucideIcon } = {
   Github,
   Linkedin,
   Mail,
-  Store
+  Store,
+  Plug,
+  BadgeDollarSign,
+  Upload
 };

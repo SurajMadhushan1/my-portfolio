@@ -13,7 +13,7 @@ export function HeroSection() {
             <div className="space-y-6 text-left animate-fade-in">
                 <p className="text-lg md:text-xl text-primary font-medium">Hello, I'm</p>
                 <h1 className="font-headline text-5xl md:text-7xl font-bold tracking-tighter text-foreground">
-                    Suraj
+                    Suraj Madhushan
                 </h1>
                 <p className="text-xl md:text-2xl text-muted-foreground">
                     A Passionate Flutter Developer Crafting Beautiful and Performant Mobile Apps.
@@ -36,7 +36,7 @@ export function HeroSection() {
                 <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl shadow-primary/20">
                     <Image
                         src="https://picsum.photos/seed/dev/400/400"
-                        alt="Suraj"
+                        alt="Suraj Madhushan"
                         fill
                         className="object-cover"
                         data-ai-hint="developer portrait"
