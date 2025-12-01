@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Suraj's Digital Canvas",
   description: "A personal portfolio for Suraj, a Flutter Developer.",
   icons: {
-    icon: [],
+    icon: "/icons/my.jpg",
   }
 };
 
