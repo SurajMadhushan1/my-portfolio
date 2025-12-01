@@ -2,10 +2,11 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu, Code } from "lucide-react";
+import { Menu } from "lucide-react";
 import { navLinks } from "@/lib/data";
 
 export function Header() {
@@ -63,7 +64,13 @@ export function Header() {
     >
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Code className="h-6 w-6 text-primary" />
+          <Image 
+            src="/icons/my.jpg" 
+            alt="Suraj Madhushan"
+            width={32}
+            height={32}
+            className="h-8 w-8 rounded-full object-cover"
+          />
           <span className="font-bold inline-block font-headline">Suraj's Digital Canvas</span>
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
