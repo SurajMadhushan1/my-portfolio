@@ -6,6 +6,9 @@ import { ScrollProgress } from '@/components/layout/scroll-progress';
 export const metadata: Metadata = {
   title: "Suraj's Digital Canvas",
   description: "A personal portfolio for Suraj, a Flutter Developer.",
+  icons: {
+    icon: [],
+  }
 };
 
 export default function RootLayout({
